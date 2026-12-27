@@ -6,7 +6,7 @@
 #                    [--skip-ollama] [--skip-model]
 #
 # Por curl:
-#   curl -fsSL https://raw.githubusercontent.com/Balisman66/fix/main/boltDyinstall.sh | sh
+#   curl -fsSL https://raw.githubusercontent.com/Balisman66/BoltDy/main/boltDyinstall.sh | sh
 #
 # Que hace:
 #   1. Clona (o actualiza) bolt.diy en --dir (def.: ~/bolt.diy).
